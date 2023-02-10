@@ -1,6 +1,32 @@
 
 ![cópia-banner-com logos](https://user-images.githubusercontent.com/124386955/217047565-a1d57d76-213f-4bda-ae65-3525348371dd.png)
 
+## 1.2 Escolher Serviço 
+
+## 1.3 Informar a UC
+
+## 1.4 Aprovação do Projeto 
+
+## 1.5 Informar Dados da Instalação
+
+##  1.6 Informar Dados do Cliente 
+
+## 1.7 Informar Dados do Projeto 
+
+## 1.8 Confirmar Envio do Pedido 
+
+## 1.9 Anexar Arquivos 
+
+## 1.10 SOLICITAC 
+
+## 2.0 Análise Prévia do Projeto 
+
+## 3.0 Base GISD 
+
+
+
+
+
 
 
 
