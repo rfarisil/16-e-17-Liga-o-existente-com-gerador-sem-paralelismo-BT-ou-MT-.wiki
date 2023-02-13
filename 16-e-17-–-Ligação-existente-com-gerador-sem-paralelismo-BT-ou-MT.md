@@ -3,19 +3,57 @@
 
 ## 1.2 Escolher Serviço 
 
+*O front-end irá selecionar o serviço Ligação existente com gerador sem paralelismo BT ou MT (No Json inserir a informação: "cd_Classificacao":16)*
+
 ## 1.3 Informar a UC
+
+*Adicionar ao Json o código da Unidade Consumidora ("cd_Uc":123) Possui pendência SAP*
 
 ## 1.4 Aprovação do Projeto 
 
 ## 1.5 Informar Dados da Instalação
 
+*Necessário alinhamento AGV As informações de dados de instalação poderão ser extraídas a partir do código UC. No caso do preenchimento manual o Json deverá ser alimentado com as seguintes informações:*
+
+```
+"enderecoInstalacao": {
+        "nr_Cep": "14080470",
+        "nm_Logradouro": "R VICENTE GOLFETO",
+        "nm_Bairro": "JD NOVA ALIANCA",
+        "nr_Imovel": "363",
+        "ds_Localizacao": "U",
+        "cd_Aer": "CAM001",
+        "cd_Segmento": 5,
+        "cd_Logradouro": 824038,
+        "cd_Bairro": 69711,
+        "cd_Municipio": 3543402,
+        "ds_Latitude": "-10.10",
+        "ds_Longitude": "-10.10"
+    },
+```
+
+*Se endereço de correspondência for igual ao endereço de instalação alimentar “enderecoCorrespondencia” com as mesmas informações inseridas em “enderecoInstalacao”.*
+
+
 ##  1.6 Informar Dados do Cliente 
 
-## 1.7 Informar Dados do Projeto 
+*Nessa etapa os dados são preenchidos automaticamente.* 
+
+## 1.7 Informar Dados do Projeto
+
+*Similar aos dados do serviço no PP antigo.* 
 
 ## 1.8 Confirmar Envio do Pedido 
 
+*Confirmar envio.*
+
 ## 1.9 Anexar Arquivos 
+
+*O projetista poderá salvar anexos no endpoint (/api/arquivos/salvararquivo.*
+![image](https://user-images.githubusercontent.com/124386955/218477674-3a31c3e8-7024-483f-999d-46e175ea1e69.png)
+
+*1.4 => Será realizado um post no endpoint ("/api/criarProjeto/validarprojeto") Essa etapa será realizada após a etapa de Anexar Arquivos (1.9)*
+
 
 ### Clique para Expandir Lista JSON
 <details><summary>Expandir</summary>
