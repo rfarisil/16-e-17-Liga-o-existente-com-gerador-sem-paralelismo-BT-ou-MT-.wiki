@@ -52,7 +52,7 @@
 *O projetista poderá salvar anexos no endpoint (/api/arquivos/salvararquivo.*
 ![image](https://user-images.githubusercontent.com/124386955/218477674-3a31c3e8-7024-483f-999d-46e175ea1e69.png)
 
-*1.4 => Será realizado um post no endpoint ("/api/criarProjeto/validarprojeto") Essa etapa será realizada após a etapa de Anexar Arquivos (1.9)*
+*1.4 Será realizado um post no endpoint ("/api/criarProjeto/validarprojeto") Essa etapa será realizada após a etapa de Anexar Arquivos (1.9)*
 
 
 ### Clique para Expandir Lista JSON
