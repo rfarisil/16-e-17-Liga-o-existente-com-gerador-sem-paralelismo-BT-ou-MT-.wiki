@@ -3,17 +3,31 @@
 
 ## 1.2 Escolher Serviço 
 
-*O front-end irá selecionar o serviço Ligação existente com gerador sem paralelismo BT ou MT (No Json inserir a informação: "cd_Classificacao":16)*
+*O frontend irá selecionar o serviço que deseja realizar, neste caso será alimentado o json com a informação: "cd_Classificacao":16*
 
 ## 1.3 Informar a UC
 
-*Adicionar ao Json o código da Unidade Consumidora ("cd_Uc":123) Possui pendência SAP*
+*Será perguntado se existe uma UC para faturamento, caso exista será efetuado a consulta no endpoint (/api/instalacao/numero/{numeroInstalacao}):*
+
+![image](https://github.com/rfarisil/16-e-17-Liga-o-existente-com-gerador-sem-paralelismo-BT-ou-MT-/assets/124386955/a1b74053-f765-4598-b90b-dfed7d9c8432)
+
+
+
+
+
 
 ## 1.4 Aprovação do Projeto 
 
+*Nesta etapa de aprovação prévia de projeto será iniciado um protocolo, número de atividade e nota de serviço.*
+
+
+
 ## 1.5 Informar Dados da Instalação
 
-*Necessário alinhamento AGV As informações de dados de instalação poderão ser extraídas a partir do código UC. No caso do preenchimento manual o Json deverá ser alimentado com as seguintes informações:*
+*Iremos  consultar o endpoint (/api/internal/getendereco/{cep})*
+
+![image](https://github.com/rfarisil/16-e-17-Liga-o-existente-com-gerador-sem-paralelismo-BT-ou-MT-/assets/124386955/5ae7d03a-49f9-4c1d-a02a-39e55d949a83)
+
 
 ```
 "enderecoInstalacao": {
