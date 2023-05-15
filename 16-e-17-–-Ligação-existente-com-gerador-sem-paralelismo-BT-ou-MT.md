@@ -29,44 +29,60 @@
 ![image](https://github.com/rfarisil/16-e-17-Liga-o-existente-com-gerador-sem-paralelismo-BT-ou-MT-/assets/124386955/5ae7d03a-49f9-4c1d-a02a-39e55d949a83)
 
 
-```
-"enderecoInstalacao": {
-        "nr_Cep": "14080470",
-        "nm_Logradouro": "R VICENTE GOLFETO",
-        "nm_Bairro": "JD NOVA ALIANCA",
-        "nr_Imovel": "363",
-        "ds_Localizacao": "U",
-        "cd_Aer": "CAM001",
-        "cd_Segmento": 5,
-        "cd_Logradouro": 824038,
-        "cd_Bairro": 69711,
-        "cd_Municipio": 3543402,
-        "ds_Latitude": "-10.10",
-        "ds_Longitude": "-10.10"
-    },
-```
-
-*Se endereço de correspondência for igual ao endereço de instalação alimentar “enderecoCorrespondencia” com as mesmas informações inseridas em “enderecoInstalacao”.*
-
-
 ##  1.6 Informar Dados do Cliente 
 
-*Nessa etapa os dados são preenchidos automaticamente.* 
+*Iremos informar os dados do cliente, iniciando pelo endpoint (/api/parceironegocio/consultar/{documento}/{tipodocumento}) para validar o tipo de documento e se o mesmo está válido* 
+
+![image](https://github.com/rfarisil/16-e-17-Liga-o-existente-com-gerador-sem-paralelismo-BT-ou-MT-/assets/124386955/5cd1bf22-1c8b-4049-a2de-e7a319b4f336)
+
+*Posteriormente iremos validar a atividade econômica no endpoint (/api/criarprojeto/consultaratividadeeconomica)*
+
+*E na sequência sua natureza jurídica no endpoint (/api/criarprojeto/consultarnaturezajuridica)*
+
+![image](https://github.com/rfarisil/16-e-17-Liga-o-existente-com-gerador-sem-paralelismo-BT-ou-MT-/assets/124386955/8f0e7c5b-79f6-468a-9bf7-da915b66eb1b)
+
+
+
 
 ## 1.7 Informar Dados do Projeto
 
-*Similar aos dados do serviço no PP antigo.* 
+*Necessário informar dados do projeto para complemento do json* 
+
+
 
 ## 1.8 Confirmar Envio do Pedido 
 
-*Confirmar envio.*
+*No momento de confirmar pedido será realizado post no endpoints (/api/criarProjeto/validarprojeto)*
+
+![image](https://github.com/rfarisil/16-e-17-Liga-o-existente-com-gerador-sem-paralelismo-BT-ou-MT-/assets/124386955/24a0da3b-8203-4c75-ae53-02a0bdf8d5f4)
+
+
+![image](https://github.com/rfarisil/16-e-17-Liga-o-existente-com-gerador-sem-paralelismo-BT-ou-MT-/assets/124386955/ee7af702-e4c8-4c38-b41a-2b276dbd2ad0)
+
+
 
 ## 1.9 Anexar Arquivos 
 
-*O projetista poderá salvar anexos no endpoint (/api/arquivos/salvararquivo.*
-![image](https://user-images.githubusercontent.com/124386955/218477674-3a31c3e8-7024-483f-999d-46e175ea1e69.png)
+*Nesta etapa devemos anexar os arquivos (/api/arquivos/salvararquivo) solicitados na EF, conforme os prints*
 
-*1.4 Será realizado um post no endpoint ("/api/criarProjeto/validarprojeto") Essa etapa será realizada após a etapa de Anexar Arquivos (1.9)*
+![image](https://github.com/rfarisil/16-e-17-Liga-o-existente-com-gerador-sem-paralelismo-BT-ou-MT-/assets/124386955/209b3e5b-77d0-49b7-a626-5d2c4796230d)
+
+![image](https://github.com/rfarisil/16-e-17-Liga-o-existente-com-gerador-sem-paralelismo-BT-ou-MT-/assets/124386955/05f60260-1121-4e49-862a-1dc1056134d4)
+
+![image](https://github.com/rfarisil/16-e-17-Liga-o-existente-com-gerador-sem-paralelismo-BT-ou-MT-/assets/124386955/a97dd8d3-4020-42fa-a6db-698a72b3fca1)
+
+![image](https://github.com/rfarisil/16-e-17-Liga-o-existente-com-gerador-sem-paralelismo-BT-ou-MT-/assets/124386955/7cdbf9cd-7cf9-424c-b743-c18e4aa5c383)
+
+
+![image](https://github.com/rfarisil/16-e-17-Liga-o-existente-com-gerador-sem-paralelismo-BT-ou-MT-/assets/124386955/6ddfa44f-8472-449a-8bd7-6c760893fe76)
+
+
+![image](https://github.com/rfarisil/16-e-17-Liga-o-existente-com-gerador-sem-paralelismo-BT-ou-MT-/assets/124386955/56253635-fef6-437d-a0a1-c237c8f43434)
+
+*Após anexar os arquivos devemos finalizar o projeto no endpoint (/api/finalizarprojeto?codigoProjeto={código do projeto})*
+
+![image](https://github.com/rfarisil/16-e-17-Liga-o-existente-com-gerador-sem-paralelismo-BT-ou-MT-/assets/124386955/b8d35118-87f3-4ba5-a123-f57846a45be4)
+
 
 
 ### Clique para Expandir Lista JSON
@@ -76,299 +92,45 @@
 
 ```
 {
-    "Vl_Potencia_Gerador": 850,
     "cd_Classificacao": 16,
-    "tp_servico": "MT",
-    "cd_Uc": 123,
-    "cd_Classe": 1,
-    "cd_cliente": 1,
-    "id_Subclasse": 1,
-    "dt_Art": "2022-07-06T18:39:35.497Z",
-    "dt_Ligacao_Prevista": "2022-10-06T18:39:35.497Z",
-    "in_Optante": "B",
-    "ds_Titulo": "Teste criar projeto 81",
-    "fg_Motor": 0,
-    "fg_Disjuntor": 0,
-    "fg_Optante": 1,
-    "cd_Profissional_Responsavel": 359,
-    "in_Viabilidade": 1,
-    "in_Projeto": 0,
-    "nr_Art": "785634527588736",
-    "fg_Ligacao": false,
-    "fg_Conexao": true,
-    "cd_Uc_Vizinho": 0,
-    "nr_Medidor_Vizinho": "987654",
-    "cd_Categoria_Existente": 1,
-    "cd_Categoria_Cadastrada": 1,
-    "cd_Categoria_Escolhida": 1,
-    "Vl_Carga_Total_Projetada": "850",
-    "id_Finalidade_Uso": 1,
-    "Cd_Tensao_Fornecimento": 829,
-    "Vl_Trafo": 300,
-    "Vl_Demanda": 250,
-    "enderecoInstalacao": {
-        "nr_Cep": "14080470",
-        "nm_Logradouro": "R VICENTE GOLFETO",
-        "nm_Bairro": "JD NOVA ALIANCA",
-        "nr_Imovel": "363",
-        "ds_Localizacao": "U",
-        "cd_Aer": "CAM001",
-        "cd_Segmento": 5,
-        "cd_Logradouro": 824038,
-        "cd_Bairro": 69711,
-        "cd_Municipio": 3543402,
-        "ds_Latitude": "-10.10",
-        "ds_Longitude": "-10.10"
-    },
-    "enderecoCliente": {
-        "nr_Cep": "14080470",
-        "nm_Logradouro": "R VICENTE GOLFETO",
-        "nm_Bairro": "JD NOVA ALIANCA",
-        "nr_Imovel": "363",
-        "ds_Localizacao": "U",
-        "cd_Aer": "CAM001",
-        "cd_Segmento": 5,
-        "cd_Logradouro": 824038,
-        "cd_Bairro": 69711,
-        "cd_Municipio": 3543402,
-        "ds_Latitude": "-10.10",
-        "ds_Longitude": "-10.10"
+    "Email_Profissional_Responsavel": "teste@teste.com",    
+    "cd_Uc": 140,
+    "ds_Titulo": "Teste fluxo 16",
+    "Vl_Potencia_Gerador": 60,
+    "Vl_Fator_Potencia": 70,
+    "Vl_Tensao_Saida": 80,
+    "dt_Ligacao_Prevista": "2023-02-16",
+    "projetoInformacoesAdicionais": {
+        "latitude": "-11.1",
+        "longitude": "-22.2",
+        "InscricaoEstadual": "000.000.000.000",
+        "InscricaoEstadualUf": "0",
+        "InscricaoEstadualIsento": "0",
+        "InscricaoMunicipal": null
+    },   
+    "cliente": {
+        "tipoPessoa": 1,
+        "razaoSocial": "Cliente Teste",
+        "cnpj": "39096655000140",
+        "nomeFantasia": "Teste Nome fantasia",
+        "dataInicioAtividadeEconomica": "10/01/2021",
+        "IdFinalidadeUso": 280,
+        "codigoNaturezaJuridica": "213-5",
+        "telefone": "19-32323232",
+        "celular": "19-998999999",
+        "email": "andrebenincasa@email.com"
     },
     "enderecoCorrespondencia": {
-        "nr_Cep": "27259390",
-        "nm_Logradouro": "R TRINTA E SETE",
-        "nm_Bairro": "JD VILA RICA",
-        "nr_Imovel": "363",
-        "ds_Localizacao": "U",
-        "cd_Aer": "CAM001",
-        "cd_Segmento": 5,
-        "cd_Logradouro": 824038,
-        "cd_Bairro": 69711,
-        "cd_Municipio": 3543402,
-        "ds_Latitude": "-10.10",
-        "ds_Longitude": "-10.10"
-    },
-    "analisePreviaProjeto": {
-        "maisDeUmMedidor": false,
-        "quantidadeMedidor": 0,
-        "categoria": "string",
-        "tensao": "string",
-        "ramalSubterraneo": true,
-        "medicaoPosteDist": true,
-        "codigoClassificacao": 0,
-        "necessariaAprovacaoPreviaProjeto": false,
-        "possuiProjetoAprovado": true
+        "eIgualEnderecoInstalacao": true
     },
     "contatoComercial": {
-        "nome": "JOSE",
-        "sobrenome": "SILVA",
-        "email": "teste@teste.com",
-        "tipoPessoa": "1",
-        "numeroDocumento": "39876543256",
-        "tipoDocumento": "2",
-        "contatos": [
-            {
-                "numeroTelefone": "87654345678",
-                "tipoContato": "1"
-            }
-        ]
-    },
-    "projetoInformacoesAdicionais": {
-        "latitude": "-11.11",
-        "longitude": "-11.11",
-        "cd_Fonte_Geradora": "2",
-        "potencia_Gerador": "5",
-        "carga_Atual": "5",
-        "cd_Sistema_Compensacao": "01",
-        "nr_Medidor_Vizinho": "987655",
-        "fg_Necessita_Analise_Previa": false,
-        "fg_Ligacao": false,
-        "fg_Conexao": true,
-        "fg_Autoriza_Entrega_Contrato_Fatura": true,
-        "inscricaoEstadual": "4534534535",
-        "inscricaoMunicipal": "356546",
-        "fg_Altera_Carga_Consumo": true,
-        "fg_Distancia_Rede_150_Metros": true,
-        "cd_Categoria_Existente": 1,
-        "cd_Categoria_Cadastrada": 1,
-        "cd_Categoria_Escolhida": 1,
-        "Id_Finalidade_Solic": 1,
-        "Nm_Detalhes_Solicitacao": "Detalhe da Solicitação",
-        "Cd_Operacao_Gerador": 1,
-        "Cd_Tipo_Informacao_Desejada": 1
-    },
-    "instalacaoSap": {
-        "id": "3fa85f64-5717-4562-b3fc-2c963f66afa6",
-        "numero": 123,
-        "endereco": {
-            "cep": "string",
-            "logradouro": "string",
-            "bairro": "string",
-            "distrito": "string",
-            "numeroImovel": "string",
-            "complemento": "string",
-            "referencia": "string",
-            "localizacao": "string",
-            "codigoAer": "string",
-            "tipoEndereco": "string",
-            "descricaoMunicipio": "string",
-            "descricaoUnidadeFederativa": "RS"
-        },
-        "situacaoId": "3fa85f64-5717-4562-b3fc-2c963f66afa6",
-        "descricaoSituacao": "Ativo",
-        "classificacaoId": "3fa85f64-5717-4562-b3fc-2c963f66afa6",
-        "descricaoClassificacao": "NA",
-        "grupo": "B",
-        "titular": {
-            "numeroParceiro": "776354425",
-            "documento": "87645344562"
-        },
-        "distribuidoraId": "3fa85f64-5717-4562-b3fc-2c963f66afa6",
-        "usuarioDelegado": true,
-        "parceiroNegocio": {
-            "codigoFormaJuridica": "A",
-            "codigoNumeroAtividade": "A",
-            "codigoParceiroNegocio": 776354425,
-            "codigoSegmento": 5,
-            "codigoTipoDocumento": "1",
-            "contato": {
-                "numeroTelefone": "19997365423",
-                "tipoContato": "1"
-            },
-            "dataNascimento": "1990-09-06T18:39:35.501Z",
-            "endereco": {
-                "cep": "93548008",
-                "logradouro": "R IDAULINO LIMA DOS SANTOS",
-                "bairro": "CANUDOS",
-                "distrito": "",
-                "numeroImovel": "98",
-                "complemento": "",
-                "referencia": "",
-                "localizacao": "U",
-                "codigoAer": "NHA001",
-                "tipoEndereco": "1",
-                "descricaoMunicipio": "NOVO HAMBURGO",
-                "descricaoUnidadeFederativa": "RS"
-            },
-            "formaTratamento": "SR",
-            "nome": "JOSE",
-            "numeroDocumento": "84765365254",
-            "sobreNome": "Silva",
-            "possuiDebitos": true
-        },
-        "tensaoFornecimento": "220V"
-    },
-    "listaUnidadesAnexoG": [
-        {
-            "distribuicao_Energia": true,
-            "vl_Distribuicao_Energia": 100,
-            "cd_Uc": 123,
-            "nm_Beneficiario": "JOSE SILVA",
-            "nr_Doc_Beneficiario": "65467365423",
-            "ds_Endereco": "Rua Jose Silva, 99. Campinas - SP"
-        }
-    ],
-    "formularioAnexoF": {
-        "nm_Titular": "string",
-        "nr_Cpf_Cnpj": "string",
-        "nr_Uc": "string",
-        "logradouro": "string",
-        "nr_Logradouro": "string",
-        "nm_Bairro": "string",
-        "nr_Cep": "string",
-        "nm_Municipio": "string",
-        "sg_Uf": "RS",
-        "latitude": "string",
-        "longitude": "string",
-        "nr_Telefone": "string",
-        "email": "string",
-        "nm_Usina": "string",
-        "outorga_Registro": true,
-        "ceg": "string",
-        "tp_Ato_Outorga_Registro": "string",
-        "nr_Ato_Outorga_Registro": "string",
-        "dt_Ato_Outorga_Registro": "2022-09-06T18:39:35.501Z",
-        "padrao_Entrada": "string",
-        "tipo_Atendimento": "string",
-        "nr_Fases_Instalacao": "string",
-        "cabos": "string",
-        "cx_Medicao": "string",
-        "demanda_Disponibilizada": "string",
-        "carga_Instalada": "string",
-        "disjuntor": 0,
-        "inversores": [
-            {
-                "cd_Anexo_F": 0,
-                "qtd_Total": 0,
-                "fabricante": "string",
-                "modelo": "string",
-                "conexao": "string",
-                "potencia_Nominal": 0
-            }
-        ],
-        "modulos": [
-            {
-                "cd_Anexo_F": 0,
-                "qtd_Total": 0,
-                "fabricante": "string",
-                "modelo": "string",
-                "potencia_Pico": 0
-            }
-        ]
-    },
-    "cliente": {
-        "tipoPessoa": 2,
-        "nomeCompletoCliente": "Jose Silva 2",
-        "nomeCliente": "Jose",
-        "sobrenomeCliente": "Silva",
-        "cpf": "24839436519",
-        "cnpj": "",
-        "dataNascimento": "1990-09-06T18:39:35.502Z",
-        "telefone": "19983765345",
-        "celular": "19998376546",
-        "email": "teste@teste.com",
-        "clienteNumeroPN": "715245676",
-        "rg": "479942870"
-    },
-    "anexoVII": {
-        "bancoCapacitores": [
-            {
-                "cd_Projeto": 0,
-                "quantidade": 0,
-                "potencia_Nominal_Kvar": 0,
-                "tipo_Instalacao": "string",
-                "modo_Operacao": "string",
-                "detalhe_Modo_Operacao": "string"
-            }
-        ],
-        "equipamentoHospitalar": [
-            {
-                "cd_Projeto": 0,
-                "tipo_Equipamento": "string",
-                "nr_Fases_Lado_Ca": "string",
-                "potencia_Kva": 0,
-                "equipamentoHospitalarAmplitude": [
-                    {
-                        "cd_anexo_vii_equipamento_hospital": 0,
-                        "amplitude_percentual": " ",
-                        "vl_ordem": 0
-                    }
-                ]
-            }
-        ]
+        "eIgualProfissionalResponsavel": true
     }
 }
-
 ```
 
 </p>
 </details>
-
-## 1.10 SOLICITAC 
-
-## 2.0 Análise Prévia do Projeto 
-
-## 3.0 Base GISD 
 
 
 
